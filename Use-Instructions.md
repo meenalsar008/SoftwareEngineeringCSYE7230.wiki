@@ -1,1 +1,0 @@
-Primary User: Buy Medicine
